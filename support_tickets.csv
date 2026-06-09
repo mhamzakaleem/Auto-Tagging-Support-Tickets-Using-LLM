@@ -1,0 +1,18 @@
+ticket,tag
+Unable to login to my account,Account Access
+Forgot my password and cannot reset it,Account Access
+Payment failed during checkout,Billing
+Received wrong invoice amount,Billing
+Need refund for duplicate charge,Billing
+Application crashes after latest update,Bug Report
+Error appears when uploading files,Bug Report
+Email notifications are not working,Technical Support
+Cannot connect to the service,Technical Support
+Website loading very slowly,Performance
+Dashboard takes too long to open,Performance
+Please add dark mode feature,Feature Request
+Need export to Excel functionality,Feature Request
+Suspicious login attempt detected,Security
+Concern about account security,Security
+How do I update my profile?,General Inquiry
+Where can I find documentation?,General Inquiry
